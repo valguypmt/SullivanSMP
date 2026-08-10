@@ -327,13 +327,12 @@ section {
   background: gray;
 }
 
-/* optional subtle pulse while checking */
 .status-box.checking {
   opacity: 0.85;
 }
 
       .spacer {
-  height: 20px;      /* adjust */
+  height: 20px;     
   margin: 0;
   visibility: hidden;
 }
@@ -407,7 +406,6 @@ section {
     margin-top: 20px;
 }
 
-/* shared pill style */
 .server-status,
 .server-note {
     display: flex;
@@ -422,14 +420,12 @@ section {
     box-shadow: 0 4px 12px rgba(0,0,0,0.6);
 }
 
-/* dots */
 .dot {
     width: 9px;
     height: 9px;
     border-radius: 50%;
 }
 
-/* states */
 .online .dot {
     background: #00ff66;
     box-shadow: 0 0 6px #00ff66;
@@ -445,7 +441,6 @@ section {
     animation: blink 1.2s infinite;
 }
 
-/* typing dots effect */
 @keyframes blink {
     0%, 100% { opacity: 0.3; }
     50% { opacity: 1; }
@@ -486,8 +481,8 @@ section {
 }
 
 .notice {
-  background: rgba(0, 0, 0, 0.35); /* lighter than before */
-  backdrop-filter: blur(4px);     /* was probably 8–12px */
+  background: rgba(0, 0, 0, 0.35); 
+  backdrop-filter: blur(4px);     
   -webkit-backdrop-filter: blur(4px);
 
   border-radius: 14px;
@@ -522,12 +517,6 @@ section {
   <span class="dot"></span>
   <span id="status-text">Checking server status<span id="dots">...</span></span>
 </div>
-
-<!--
-<div class="server-status-wrap">
-    <div class="server-note checking" id="serverNote">
-        <span id="noteText">Nguyên Nhân: Bảo Trì - Dự kiến Mở Lại: Sớm Nhất Có Thể </span>
-    </div> -->
 
 </div>
 
@@ -664,7 +653,7 @@ section {
 	<section>
   <div class="box">
     <h2><u>Thông tin kĩ thuật về server</u></h2>
-       <!----> <div class="server-core">
+ <div class="server-core">
   <div class="core-item">🧠 CPU: I3 10100</div>
   <div class="core-item">💾 RAM: 16GB DDR4 2666Mhz</div>
   <div class="core-item">💽 Storage: 160GB Sata SSD</div>
@@ -900,10 +889,9 @@ setTimeout(() => {
         
         
         
-        dot.style.background ="#00ff00";
-        text.textContent = "Server Online";
+        dot.style.background ="#ff3b3b";
+        text.textContent = "Server Offline";
         /* RED:#ff3b3b  -  GREEN: #00ff00*/
-        /* [Nguyên Nhân: Bảo Trì - Dự kiến Mở Lại: Sớm Nhất Có Thể] */
         
         
         
@@ -913,7 +901,7 @@ setTimeout(() => {
         
         
         
-/* EDIT THE SERVER STATUS MANUALLY UP HERE */
+/* EDIT THE SERVER STATUS MANUALLY UP THERE */
       }
     })
     .catch(() => {
